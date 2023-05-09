@@ -1,0 +1,25 @@
+2022-08-26 16:54:59[WARN] user: dev
+GET /api/v1/tweets
+USE eager loading detected
+  Tweet => [:user]
+  Add to your query: .includes([:user])
+Call stack
+  /home/dev/Documents/Peronal projects/twitter/app/serializers/tweet_serializer.rb:20:in `user_name'
+  /home/dev/Documents/Peronal projects/twitter/app/controllers/api/v1/tweets_controller.rb:8:in `index'
+
+2022-08-26 16:55:16[WARN] user: dev
+GET /api/v1/tweets
+USE eager loading detected
+  Tweet => [:user]
+  Add to your query: .includes([:user])
+Call stack
+  /home/dev/Documents/Peronal projects/twitter/app/serializers/tweet_serializer.rb:20:in `user_name'
+  /home/dev/Documents/Peronal projects/twitter/app/controllers/api/v1/tweets_controller.rb:8:in `index'
+
+2022-08-26 16:55:56[WARN] user: dev
+GET /api/v1/tweets
+AVOID eager loading detected
+  Tweet => [:likes]
+  Remove from your query: .includes([:likes])
+Call stack
+
